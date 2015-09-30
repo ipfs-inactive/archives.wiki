@@ -12,3 +12,5 @@ Some suggestions for possible future archival efforts:
 - R&D publications ([Google](http://research.google.com/pubs/papers.html), [Microsoft](http://research.microsoft.com/apps/catalog/default.aspx?t=publications), [Yahoo!](https://labs.yahoo.com/publications/), etc)
 - [Orchid eprints](http://www.orchid.ac.uk/eprints/)
 - http://kevinchai.net/datasets
+- http://eprint.iacr.org/
+- http://textfiles.com/
