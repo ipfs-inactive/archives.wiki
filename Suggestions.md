@@ -14,3 +14,4 @@ Some suggestions for possible future archival efforts:
 - http://kevinchai.net/datasets
 - http://eprint.iacr.org/
 - http://textfiles.com/
+- http://aminet.net/
